@@ -1,11 +1,11 @@
 <h1 align="center">Pedro D. Ferreira</h1>
 
 <p align="center">
-  Data Engineer & Cybersecurity Student | Red Team & Offensive Security | Python · SQL · Automation · Data Quality
+  Data Analyst | Networking & Cybersecurity | Python · SQL · Power BI · ETL/ELT · OWASP · MITRE ATT&CK · Kali Linux
 </p>
 
 <p align="center">
-  <a href="https://portfolio-data-cybersecurity.data-pedutraferreira.workers.dev">Portfolio</a> ·
+  <a href="https://dotpdf.dev">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/data-pdf/">LinkedIn</a> ·
   <a href="mailto:data.pedutraferreira@gmail.com">Email</a>
 </p>
@@ -24,7 +24,7 @@
 
 I build data products, automated workflows, and reliable reporting that connect technical work with business needs.
 
-My background combines 12+ years in projects, operations, process improvement, and stakeholder management with hands-on work in data analytics and engineering. In my most recent data role at CEPA Mobility Brazil, I supported Johnson & Johnson's SAFE FLEET data operations across 10 countries in APAC, Japan, and EMEA.
+My background combines 6+ years in data analytics, operations, and project management across international environments, with hands-on work in ETL pipelines, data quality, dashboards, and process automation. In my most recent data role at CEPA Mobility Brazil, I supported Johnson & Johnson's SAFE FLEET data operations across 10 countries in APAC, Japan, and EMEA.
 
 I work with Python, SQL, Pandas, Power BI, Excel, Power Platform, ETL, data quality, dashboards, reporting, and process automation.
 
@@ -106,16 +106,15 @@ My broader learning roadmap includes:
 
 - Data Analyst at CEPA Mobility Brazil, supporting global data operations, quality checks, dashboards, and reporting from July 2025 to August 2026
 - 10-country operational scope across APAC, Japan, and EMEA
-- 12+ years leading audiovisual projects, teams, budgets, suppliers, and international clients through Varanda Vista Filmes
-- Open to Data Analytics, BI, Data Operations, Junior Data Engineering, Data Quality, and entry-level Cybersecurity opportunities
+- Open to Data Analytics (Pleno), Data Operations, BI, Junior Data Engineering, and entry-level Networking/Cybersecurity opportunities
 
 ## Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=cloudflare&logoColor=white)](https://portfolio-data-cybersecurity.data-pedutraferreira.workers.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=cloudflare&logoColor=white)](https://dotpdf.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/data-pdf/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DATAdotPDF)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:data.pedutraferreira@gmail.com)
 
 <p align="center">
-  From audiovisual storytelling to reliable data and security systems.
+  From operational data to networks and security systems.
 </p>

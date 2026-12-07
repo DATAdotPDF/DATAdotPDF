@@ -1,7 +1,7 @@
 <h1 align="center">Pedro D. Ferreira</h1>
 
 <p align="center">
-  Data Analyst | Networking & Cybersecurity | Python · SQL · Power BI · ETL/ELT · OWASP · MITRE ATT&CK · Kali Linux
+  Data Analyst | Data Engineer · Python · SQL · Power BI · ETL/ELT · Airflow · AWS
 </p>
 
 <p align="center">
@@ -27,8 +27,6 @@ I build data products, automated workflows, and reliable reporting that connect 
 My background combines 6+ years in data analytics, operations, and project management across international environments, with hands-on work in ETL pipelines, data quality, dashboards, and process automation. In my most recent data role at CEPA Mobility Brazil, I supported Johnson & Johnson's SAFE FLEET data operations across 10 countries in APAC, Japan, and EMEA.
 
 I work with Python, SQL, Pandas, Power BI, Excel, Power Platform, ETL, data quality, dashboards, reporting, and process automation.
-
-I am now expanding this foundation into cybersecurity through the Senac RJ and Cisco training path, with focus on systems, networks, defensive security, incident response, and secure data operations.
 
 ## Core stack
 
@@ -65,48 +63,17 @@ I am now expanding this foundation into cybersecurity through the Senac RJ and C
 | [SIDRA and IBGE public data](https://github.com/DATAdotPDF/Desafio_Pratico_DNC_Grupo6) | Dimensional modeling and a dashboard for public indicators | Power BI, Power Query, SIDRA, Star Schema |
 | [WhatsApp finance bot](https://github.com/DATAdotPDF/BOT_Financeiro_WPP) | Message-based automation for recording financial movements | Node.js, JavaScript, WhatsApp automation |
 
-## Cybersecurity journey
+## Current studies
 
-Cybersecurity at Senac RJ is in progress in 2026. The 100-hour Cisco course prepares students for the Cisco Certified Support Technician Cybersecurity path.
+Networking and security fundamentals at Senac RJ and Cisco (2026), covering TCP/IP, VLANs, firewalls, and incident response — applied to building more secure and observable data infrastructure.
 
-Current course topics:
-
-- Windows and Linux
-- Networking fundamentals
-- Common threats, attacks, and vulnerabilities
-- Network, server, and application security controls
-- Firewalls and security policies
-- Cryptography
-- Data confidentiality and availability
-- Cisco Packet Tracer labs
-- Attack and defense simulations
-
-### Tools and practices studied
-
-- **Cisco Packet Tracer:** design and validation of three-branch topologies, serial WAN, OSPF area 0, DHCP, DNS, HTTP, VLANs, ACLs, SSH, and wireless networks.
-- **Networks and protocols:** IPv4, subnetting, routing, WAN, VLANs, DHCP, DNS, HTTP, and testing with ping and traceroute.
-- **Wireshark:** packet capture and traffic analysis in controlled labs, using filters for ARP, DNS, TCP, and HTTP.
-- **CLI:** Cisco IOS configuration and terminal diagnostics with commands such as `show`, `ping`, and `traceroute`, plus Windows and Linux commands.
-- **Bash:** navigation, files, permissions, text filters, logs, and lab task automation.
-
-The practical work is documented in the [SENAC-CISCO repository](https://github.com/DATAdotPDF/SENAC-CISCO), with a [LAN-WAN and security branch](https://github.com/DATAdotPDF/SENAC-CISCO/tree/projeto-lan-wan), a [Copa Norte network branch](https://github.com/DATAdotPDF/SENAC-CISCO/tree/projeto-copa-norte), and the [course documents](https://github.com/DATAdotPDF/SENAC-CISCO/tree/senac-cisco-ciberseguranca/documentos).
-
-### Study roadmap
-
-My broader learning roadmap includes:
-
-- Systems and scripting: Linux, Windows, Bash, PowerShell, and Python
-- Network analysis: TCP/IP, subnetting, DNS, TLS, Nmap, Wireshark, and tcpdump
-- Defensive security: hardening, firewalls, IDS/IPS, EDR, SIEM, SOAR, logs, and incident response
-- Application and cloud security: OWASP Top 10, IAM, AWS, Azure, and GCP security concepts
-- Governance and risk: NIST, CIS Controls, vulnerability management, and security policies
-- Practice: Cisco labs, CTFs, threat hunting, digital forensics, and blue-team exercises
+Practical work is documented in the [SENAC-CISCO repository](https://github.com/DATAdotPDF/SENAC-CISCO).
 
 ## Professional snapshot
 
 - Data Analyst at CEPA Mobility Brazil, supporting global data operations, quality checks, dashboards, and reporting from July 2025 to August 2026
 - 10-country operational scope across APAC, Japan, and EMEA
-- Open to Data Analytics (Pleno), Data Operations, BI, Junior Data Engineering, and entry-level Networking/Cybersecurity opportunities
+- Open to Data Analytics (Pleno), Data Operations, BI, and Junior Data Engineering opportunities
 
 ## Connect
 
@@ -116,5 +83,5 @@ My broader learning roadmap includes:
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:data.pedutraferreira@gmail.com)
 
 <p align="center">
-  From operational data to networks and security systems.
+  Turning raw data into decisions.
 </p>
